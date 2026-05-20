@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+  <!-- HEADER -->
+  <header class="hero">
+
+    <div class="hero-left">
+
+      <img src="profile.jpg" alt="my photo"
+      class="profile-pic" onclick="openImage()">
+
+      <div>
+        <h1>Hi, I'm Favoured Ajibola Ituraoluwa</h1>
+
+        <p class="intro">
+          Creative Developer .Tech Enthusiast .Future Cybersecurity Specialist . and someone passionate
+          about building things.
+        </p>
+
+        <a href="https://wa.me/+2349015525317" target="_blank" class="btn">
+          Chat Me On WhatsApp
+        </a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section">
+
+    <h2>About Me</h2>
+
+    <p>
+I’m a creative and passionate individual who enjoys building modern digital experiences and learning new things in technology. I love exploring creativity through design, coding, and personal projects that allow me to express ideas in unique ways.
+
+I’m constantly improving my skills and challenging myself to grow, especially in areas related to web development, creativity, and cybersecurity. I enjoy turning ideas into real projects that people can interact with and enjoy.
+</p>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section">
+
+    <h2>Skills</h2>
+
+    <div class="skills">
+
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>UI Design</span>
+      <span>Creativity</span>
+      <span>Cybersecurity</span>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section">
+
+    <h2>Projects</h2>
+
+    <div class="project-card">
+
+      <h3>Portfolio Website</h3>
+
+      <p>
+        A personal portfolio website designed to show my personality,
+        creativity, and projects.
+      </p>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>Quiz App</h3>
+
+<p>
+An interactive quiz application designed to test knowledge through engaging questions and a clean user interface. Built as one of my early creative coding projects.
+</p>
+
+      <p>
+        Research and learning focused on online safety and technology.
+      </p>
+      
+<a href="https://fancy-monstera-391b90.netlify.app/" target="_blank" class="btn">
+  Open Quiz App
+</a>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+
+    <h2>Let's Connect</h2>
+
+    <p>
+      Feel free to contact me for collaborations,
+      ideas, or opportunities.
+    </p>
+
+    <a href= https://wa.me/+2349015525317 target="_blank" class="btn dark">
+      Message Me
+    </a>
+
+  </section>
+
+<div id="imageModal" class="modal" onclick="closeImage()">
+  <img id="modalImg" src="profile.jpg" alt="expanded image">
+</div>
+
+<script>
+function openImage(){
+  document.getElementById("imageModal").style.display = "flex";
+}
+
+function closeImage(){
+  document.getElementById("imageModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
